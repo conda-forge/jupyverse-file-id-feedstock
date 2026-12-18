@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.2"
+  version: "0.1.3"
 
 package:
   name: jupyverse-file-id
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/j/jupyverse-file-id/jupyverse_file_id-${{ version }}.tar.gz
-    sha256: 361f43d75fc88608309d215140f475dc90ddfffccb5ad6e3ac366c52e2f75954
+    sha256: 4430aa4887b7c356de3da0cc9843c87ebbcbbeefbec1b4d3d38ee415228154fb
 
 build:
   noarch: python
